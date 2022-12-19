@@ -1,11 +1,23 @@
 **Actie**
 
-Als je over de link beweegt met je muis, verandert de achtergrond kleur van het woord.
+Als je op de link klikt, verplaatst het woord een stuk naar beneden. Zodra je er weer op klikt, springt deze terug naar boven.
 
 **Schets**
 
-<img src=https://user-images.githubusercontent.com/112859814/208110160-2029057a-4d39-4d28-99fc-95006af5dc30.jpg alt='' width=50%>
+<img src=https://user-images.githubusercontent.com/112859814/208379842-cfcb81b9-a865-44b4-b760-443f13651b59.jpg alt='' width=50%>
 
 **Werking**
 
-De eventListners die ik heb gebruikt zijn `mouseover` en `mouseout`. De functie die is gebruikt is de `toggle` functie. Hierdoor wordt de aangesproken class geactiveerd als de muis over de link beweegt en weer uitgeschakeld als de muis er vanaf gaat.
+De eventListner die ik heb gebruikt is `click`. De functie die is gebruikt is de `toggle` functie. Hierdoor wordt de aangesproken class geactiveerd en gedeactiveerd als er op de link geklikt wordt.
+
+De volgende css code heb ik gebruikt:
+
+```
+a:nth-of-type(8) {
+  transition: 1s;
+}
+
+.move {
+  transform: translateY(20rem);
+}
+```
