@@ -1,11 +1,11 @@
 **Actie**
 
-Als je over de link beweegt met je muis, verandert de achtergrond kleur van het woord.
+Als je op de link focust met tabben, verandert de achtergrond kleur van het woord.
 
 **Schets**
 
-<img src=https://user-images.githubusercontent.com/112859814/208110160-2029057a-4d39-4d28-99fc-95006af5dc30.jpg alt='' width=50%>
+<img src=https://user-images.githubusercontent.com/112859814/208382804-78e8e827-81b9-4006-a72a-07985ca6a04d.jpg alt='' width=50%>
 
 **Werking**
 
-De eventListners die ik heb gebruikt zijn `mouseover` en `mouseout`. De functie die is gebruikt is de `toggle` functie. Hierdoor wordt de aangesproken class geactiveerd als de muis over de link beweegt en weer uitgeschakeld als de muis er vanaf gaat.
+De eventListner die ik heb gebruikt is `focus`. De functie die is gebruikt is de `toggle` functie. Hierdoor wordt de aangesproken class geactiveerd als er een focus op is en gedeactiveerd als de focus er vanaf gaat.
